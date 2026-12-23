@@ -1,0 +1,12 @@
+settings:
+  min-price: 10.0
+  max-price: 1000000000.0
+  default-max-listings: 10
+  expire-hours: 48
+  tax-percent: 0.0
+  click-cooldown-ms: 350
+  currency-symbol: "$"
+  blacklisted-materials:
+    - BEDROCK
+    - BARRIER
+    - COMMAND_BLOCK
