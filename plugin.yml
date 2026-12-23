@@ -1,0 +1,16 @@
+name: AuctionHouse
+version: 1.0.0
+main: vn.server.auctionhouse.AuctionHousePlugin
+api-version: '1.21'
+folia-supported: true
+depend: [Vault]
+commands:
+  ah:
+    description: Mo cho dau gia Auction House
+    usage: /ah [sell <gia> | search <tu-khoa> | reload]
+    aliases: [auction, auctionhouse]
+permissions:
+  auctionhouse.use:
+    default: true
+  auctionhouse.admin:
+    default: op
